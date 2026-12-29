@@ -19,4 +19,4 @@ If anything hurts your feelings, its a sign you have a lived example.
 
 GitHub Pages builds the site from the `main` branch. Edit the Markdown notebooks to update both the repository and the website; their contents links use standard Markdown heading anchors.
 
-On the website, notebook topics use two columns when space permits, and section headings stay visible while scrolling. Wider screens also show section navigation; smaller screens provide a Contents shortcut.
+On the website, notebook topics use two columns when space permits, and section headings stay visible while scrolling. Section navigation stays on the right as the window narrows, with topics moving to one column; phone-sized screens provide a Contents shortcut instead.
