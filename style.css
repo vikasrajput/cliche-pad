@@ -77,6 +77,22 @@ h2 {
   scroll-margin-top: 9rem;
 }
 
+.topic-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  column-gap: 2rem;
+}
+
+.topic {
+  min-width: 0;
+}
+
+@media (min-width: 46rem) {
+  .topic-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 .section-sidebar:not([hidden]) {
   position: sticky;
   top: 1rem;

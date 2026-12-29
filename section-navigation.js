@@ -2,6 +2,30 @@ const sections = Array.from(document.querySelectorAll(".notebook h2:not(#content
 const sidebar = document.querySelector(".section-sidebar");
 const sectionList = sidebar.querySelector("ol");
 
+sections.forEach((section) => {
+  let node = section.nextSibling;
+  let grid;
+  let topic;
+
+  while (node && node.nodeName !== "H2") {
+    const next = node.nextSibling;
+
+    if (node.nodeName === "H3") {
+      if (!grid) {
+        grid = document.createElement("div");
+        grid.className = "topic-grid";
+        node.before(grid);
+      }
+      topic = document.createElement("div");
+      topic.className = "topic";
+      grid.append(topic);
+    }
+
+    if (topic) topic.append(node);
+    node = next;
+  }
+});
+
 const links = sections.map((section) => {
   const item = document.createElement("li");
   const link = document.createElement("a");
