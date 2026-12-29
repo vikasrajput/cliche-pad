@@ -1,3 +1,8 @@
+---
+layout: default
+title: "The Architect's Cliche Notebook"
+---
+
 # The Architect's Cliche Notebook
 
 *One-line reminders for architects. Some old, some new. And a few disagree with each other.* 
@@ -9,35 +14,35 @@ Cliches are lessons that survived. They travel because they're short, and they m
 
 ## Contents
 
-**[[#1. Discover - Understand the problem|1. Discover - Understand the problem]]** <br>
-|  [[#Ask Better Questions|Ask Better Questions]]  |  [[#Listen Closely|Listen Closely]]  |  [[#Find the Real Problem|Find the Real Problem]]  |  [[#Understand People|Understand People]]  |  [[#Challenge Assumptions|Challenge Assumptions]]  |  [[#Blind Spots|Blind Spots]]  |  [[#Discovery Conversations|Discovery Conversations]]  |  [[#The User Journey|The User Journey]]  |  [[#Learn the Domain|Learn the Domain]]  |  [[#Who Gets Hurt?|Who Gets Hurt?]]  |
+**[1. Discover - Understand the problem](#1-discover---understand-the-problem)** <br>
+|  [Ask Better Questions](#ask-better-questions)  |  [Listen Closely](#listen-closely)  |  [Find the Real Problem](#find-the-real-problem)  |  [Understand People](#understand-people)  |  [Challenge Assumptions](#challenge-assumptions)  |  [Blind Spots](#blind-spots)  |  [Discovery Conversations](#discovery-conversations)  |  [The User Journey](#the-user-journey)  |  [Learn the Domain](#learn-the-domain)  |  [Who Gets Hurt?](#who-gets-hurt)  |
 
-**[[#2. Frame - Define success and boundaries|2. Frame - Define success and boundaries]]** <br>
-|  [[#Business Value|Business Value]]  |  [[#Meaningful Measures|Meaningful Measures]]  |  [[#Draw the Line|Draw the Line]]  |  [[#Hard Constraints|Hard Constraints]]  |  [[#Shared Expectations|Shared Expectations]]  |  [[#Define Quality|Define Quality]]  |  [[#What Comes First?|What Comes First?]]  |  [[#Planning Reality|Planning Reality]]  |  [[#Sustainability|Sustainability]]  |  [[#Commercial Logic|Commercial Logic]]  |
+**[2. Frame - Define success and boundaries](#2-frame---define-success-and-boundaries)** <br>
+|  [Business Value](#business-value)  |  [Meaningful Measures](#meaningful-measures)  |  [Draw the Line](#draw-the-line)  |  [Hard Constraints](#hard-constraints)  |  [Shared Expectations](#shared-expectations)  |  [Define Quality](#define-quality)  |  [What Comes First?](#what-comes-first)  |  [Planning Reality](#planning-reality)  |  [Sustainability](#sustainability)  |  [Commercial Logic](#commercial-logic)  |
 
-**[[#3. Understand context - See the whole system|3. Understand context - See the whole system]]** <br>
-|  [[#See the Whole System|See the Whole System]]  |  [[#What Already Exists|What Already Exists]]  |  [[#Follow the Data|Follow the Data]]  |  [[#Who Owns It?|Who Owns It?]]  |  [[#External Dependencies|External Dependencies]]  |  [[#Maps of Reality|Maps of Reality]]  |  [[#Physical Limits|Physical Limits]]  |  [[#Cognitive Load|Cognitive Load]]  |  [[#Compliance|Compliance]]  |  [[#The Vendor Landscape|The Vendor Landscape]]  |
+**[3. Understand context - See the whole system](#3-understand-context---see-the-whole-system)** <br>
+|  [See the Whole System](#see-the-whole-system)  |  [What Already Exists](#what-already-exists)  |  [Follow the Data](#follow-the-data)  |  [Who Owns It?](#who-owns-it)  |  [External Dependencies](#external-dependencies)  |  [Maps of Reality](#maps-of-reality)  |  [Physical Limits](#physical-limits)  |  [Cognitive Load](#cognitive-load)  |  [Compliance](#compliance)  |  [The Vendor Landscape](#the-vendor-landscape)  |
 
-**[[#4. Explore - Find options and test possibilities|4. Explore - Find options and test possibilities]]** <br>
-|  [[#Consider Alternatives|Consider Alternatives]]  |  [[#Choose Your Tools|Choose Your Tools]]  |  [[#Build or Buy?|Build or Buy?]]  |  [[#Prototype to Learn|Prototype to Learn]]  |  [[#Keep Options Open|Keep Options Open]]  |  [[#Reference Material|Reference Material]]  |  [[#Architectural Styles|Architectural Styles]]  |  [[#Open Source|Open Source]]  |  [[#AI Systems|AI Systems]]  |  [[#The Cost of Learning|The Cost of Learning]]  |
+**[4. Explore - Find options and test possibilities](#4-explore---find-options-and-test-possibilities)** <br>
+|  [Consider Alternatives](#consider-alternatives)  |  [Choose Your Tools](#choose-your-tools)  |  [Build or Buy?](#build-or-buy)  |  [Prototype to Learn](#prototype-to-learn)  |  [Keep Options Open](#keep-options-open)  |  [Reference Material](#reference-material)  |  [Architectural Styles](#architectural-styles)  |  [Open Source](#open-source)  |  [AI Systems](#ai-systems)  |  [The Cost of Learning](#the-cost-of-learning)  |
 
-**[[#5. Decide - Choose and explain|5. Decide - Choose and explain]]** <br>
-|  [[#Trade-offs|Trade-offs]]  |  [[#Decision Timing|Decision Timing]]  |  [[#Intellectual Honesty|Intellectual Honesty]]  |  [[#Decision Records|Decision Records]]  |  [[#Governance|Governance]]  |  [[#Constructive Disagreement|Constructive Disagreement]]  |  [[#Risk Appetite|Risk Appetite]]  |  [[#Decision Rights|Decision Rights]]  |  [[#Standards|Standards]]  |  [[#Make the Case|Make the Case]]  |
+**[5. Decide - Choose and explain](#5-decide---choose-and-explain)** <br>
+|  [Trade-offs](#trade-offs)  |  [Decision Timing](#decision-timing)  |  [Intellectual Honesty](#intellectual-honesty)  |  [Decision Records](#decision-records)  |  [Governance](#governance)  |  [Constructive Disagreement](#constructive-disagreement)  |  [Risk Appetite](#risk-appetite)  |  [Decision Rights](#decision-rights)  |  [Standards](#standards)  |  [Make the Case](#make-the-case)  |
 
-**[[#6. Design - Shape the solution|6. Design - Shape the solution]]** <br>
-|  [[#Keep It Simple|Keep It Simple]]  |  [[#Clear Contracts|Clear Contracts]]  |  [[#Distributed State|Distributed State]]  |  [[#Resilience|Resilience]]  |  [[#Secure by Design|Secure by Design]]  |  [[#Domain Modelling|Domain Modelling]]  |  [[#API Design|API Design]]  |  [[#Concurrent Work|Concurrent Work]]  |  [[#Data Storage|Data Storage]]  |  [[#Accessibility|Accessibility]]  |
+**[6. Design - Shape the solution](#6-design---shape-the-solution)** <br>
+|  [Keep It Simple](#keep-it-simple)  |  [Clear Contracts](#clear-contracts)  |  [Distributed State](#distributed-state)  |  [Resilience](#resilience)  |  [Secure by Design](#secure-by-design)  |  [Domain Modelling](#domain-modelling)  |  [API Design](#api-design)  |  [Concurrent Work](#concurrent-work)  |  [Data Storage](#data-storage)  |  [Accessibility](#accessibility)  |
 
-**[[#7. Validate - Turn confidence into evidence|7. Validate - Turn confidence into evidence]]** <br>
-|  [[#Prove the Claim|Prove the Claim]]  |  [[#Performance|Performance]]  |  [[#Failure Testing|Failure Testing]]  |  [[#Trust Boundaries|Trust Boundaries]]  |  [[#Design Reviews|Design Reviews]]  |  [[#Useful Tests|Useful Tests]]  |  [[#Statistical Thinking|Statistical Thinking]]  |  [[#Realistic Conditions|Realistic Conditions]]  |  [[#AI Evaluation|AI Evaluation]]  |  [[#Usability Testing|Usability Testing]]  |
+**[7. Validate - Turn confidence into evidence](#7-validate---turn-confidence-into-evidence)** <br>
+|  [Prove the Claim](#prove-the-claim)  |  [Performance](#performance)  |  [Failure Testing](#failure-testing)  |  [Trust Boundaries](#trust-boundaries)  |  [Design Reviews](#design-reviews)  |  [Useful Tests](#useful-tests)  |  [Statistical Thinking](#statistical-thinking)  |  [Realistic Conditions](#realistic-conditions)  |  [AI Evaluation](#ai-evaluation)  |  [Usability Testing](#usability-testing)  |
 
-**[[#8. Deliver - Make the architecture real|8. Deliver - Make the architecture real]]** <br>
-|  [[#Small Deliveries|Small Deliveries]]  |  [[#Repeatable Delivery|Repeatable Delivery]]  |  [[#Release Strategy|Release Strategy]]  |  [[#Earn Adoption|Earn Adoption]]  |  [[#What Done Means|What Done Means]]  |  [[#Build Integrity|Build Integrity]]  |  [[#Configuration|Configuration]]  |  [[#Data Cutover|Data Cutover]]  |  [[#Team Flow|Team Flow]]  |  [[#Useful Documentation|Useful Documentation]]  |
+**[8. Deliver - Make the architecture real](#8-deliver---make-the-architecture-real)** <br>
+|  [Small Deliveries](#small-deliveries)  |  [Repeatable Delivery](#repeatable-delivery)  |  [Release Strategy](#release-strategy)  |  [Earn Adoption](#earn-adoption)  |  [What Done Means](#what-done-means)  |  [Build Integrity](#build-integrity)  |  [Configuration](#configuration)  |  [Data Cutover](#data-cutover)  |  [Team Flow](#team-flow)  |  [Useful Documentation](#useful-documentation)  |
 
-**[[#9. Operate - Run, recover, and learn|9. Operate - Run, recover, and learn]]** <br>
-|  [[#Observability|Observability]]  |  [[#Service Promises|Service Promises]]  |  [[#Incident Response|Incident Response]]  |  [[#Running Costs|Running Costs]]  |  [[#Operational Discipline|Operational Discipline]]  |  [[#Troubleshooting|Troubleshooting]]  |  [[#Sustainable On-call|Sustainable On-call]]  |  [[#Security Operations|Security Operations]]  |  [[#Service Continuity|Service Continuity]]  |  [[#Resource Efficiency|Resource Efficiency]]  |
+**[9. Operate - Run, recover, and learn](#9-operate---run-recover-and-learn)** <br>
+|  [Observability](#observability)  |  [Service Promises](#service-promises)  |  [Incident Response](#incident-response)  |  [Running Costs](#running-costs)  |  [Operational Discipline](#operational-discipline)  |  [Troubleshooting](#troubleshooting)  |  [Sustainable On-call](#sustainable-on-call)  |  [Security Operations](#security-operations)  |  [Service Continuity](#service-continuity)  |  [Resource Efficiency](#resource-efficiency)  |
 
-**[[#10. Evolve and retire - Change with purpose|10. Evolve and retire - Change with purpose]]** <br>
-|  [[#Stay Fit for Purpose|Stay Fit for Purpose]]  |  [[#Technical Debt|Technical Debt]]  |  [[#Modernisation|Modernisation]]  |  [[#The Exit Plan|The Exit Plan]]  |  [[#Stewardship|Stewardship]]  |  [[#Compatibility Over Time|Compatibility Over Time]]  |  [[#Portfolio Rationalisation|Portfolio Rationalisation]]  |  [[#Institutional Memory|Institutional Memory]]  |  [[#Retirement Obligations|Retirement Obligations]]  |  [[#Continuous Improvement|Continuous Improvement]]  |
+**[10. Evolve and retire - Change with purpose](#10-evolve-and-retire---change-with-purpose)** <br>
+|  [Stay Fit for Purpose](#stay-fit-for-purpose)  |  [Technical Debt](#technical-debt)  |  [Modernisation](#modernisation)  |  [The Exit Plan](#the-exit-plan)  |  [Stewardship](#stewardship)  |  [Compatibility Over Time](#compatibility-over-time)  |  [Portfolio Rationalisation](#portfolio-rationalisation)  |  [Institutional Memory](#institutional-memory)  |  [Retirement Obligations](#retirement-obligations)  |  [Continuous Improvement](#continuous-improvement)  |
 
 ## 1. Discover - Understand the problem
 

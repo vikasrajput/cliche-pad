@@ -1,3 +1,8 @@
+---
+layout: default
+title: "The Software Engineer's Cliche Notebook"
+---
+
 # The Software Engineer's Cliche Notebook
 
 *One-line reminders for software engineers. Some old, some new. And a few disagree with each other.* 
@@ -9,35 +14,35 @@ Cliches are lessons that survived. They travel because they're short, and they m
 
 ## Contents
 
-**[[#1. Understand - Know what you are changing|1. Understand - Know what you are changing]]** <br>
-|  [[#Read the Ticket|Read the Ticket]]  |  [[#Explore the Codebase|Explore the Codebase]]  |  [[#Learn the Business|Learn the Business]]  |  [[#Nail the Requirement|Nail the Requirement]]  |  [[#Bound the Work|Bound the Work]]  |  [[#Trace Dependencies|Trace Dependencies]]  |  [[#Spot the Risks|Spot the Risks]]  |  [[#Talk to People|Talk to People]]  |  [[#Set Up Locally|Set Up Locally]]  |  [[#Get Ready to Start|Get Ready to Start]]  |
+**[1. Understand - Know what you are changing](#1-understand---know-what-you-are-changing)** <br>
+|  [Read the Ticket](#read-the-ticket)  |  [Explore the Codebase](#explore-the-codebase)  |  [Learn the Business](#learn-the-business)  |  [Nail the Requirement](#nail-the-requirement)  |  [Bound the Work](#bound-the-work)  |  [Trace Dependencies](#trace-dependencies)  |  [Spot the Risks](#spot-the-risks)  |  [Talk to People](#talk-to-people)  |  [Set Up Locally](#set-up-locally)  |  [Get Ready to Start](#get-ready-to-start)  |
 
-**[[#2. Design - Make the change easy to reason about|2. Design - Make the change easy to reason about]]** <br>
-|  [[#Keep It Small|Keep It Small]]  |  [[#Name Things|Name Things]]  |  [[#Use the Type System|Use the Type System]]  |  [[#Shape the Interface|Shape the Interface]]  |  [[#Handle Errors|Handle Errors]]  |  [[#Model State|Model State]]  |  [[#Plan the Data|Plan the Data]]  |  [[#Think Concurrently|Think Concurrently]]  |  [[#Build Trust Boundaries|Build Trust Boundaries]]  |  [[#Sketch Before Coding|Sketch Before Coding]]  |
+**[2. Design - Make the change easy to reason about](#2-design---make-the-change-easy-to-reason-about)** <br>
+|  [Keep It Small](#keep-it-small)  |  [Name Things](#name-things)  |  [Use the Type System](#use-the-type-system)  |  [Shape the Interface](#shape-the-interface)  |  [Handle Errors](#handle-errors)  |  [Model State](#model-state)  |  [Plan the Data](#plan-the-data)  |  [Think Concurrently](#think-concurrently)  |  [Build Trust Boundaries](#build-trust-boundaries)  |  [Sketch Before Coding](#sketch-before-coding)  |
 
-**[[#3. Implement - Write code people can trust|3. Implement - Write code people can trust ]]** <br>
-|  [[#Small Functions|Small Functions]]  |  [[#Readable Code|Readable Code]]  |  [[#Control Flow|Control Flow]]  |  [[#Collections|Collections]]  |  [[#Nulls and Defaults|Nulls and Defaults]]  |  [[#Resource Lifetimes|Resource Lifetimes]]  |  [[#Async Work|Async Work]]  |  [[#External Calls|External Calls]]  |  [[#Configuration|Configuration]]  |  [[#Reuse Wisely|Reuse Wisely]]  |
+**[3. Implement - Write code people can trust](#3-implement---write-code-people-can-trust)** <br>
+|  [Small Functions](#small-functions)  |  [Readable Code](#readable-code)  |  [Control Flow](#control-flow)  |  [Collections](#collections)  |  [Nulls and Defaults](#nulls-and-defaults)  |  [Resource Lifetimes](#resource-lifetimes)  |  [Async Work](#async-work)  |  [External Calls](#external-calls)  |  [Configuration](#configuration)  |  [Reuse Wisely](#reuse-wisely)  |
 
-**[[#4. Test - Prove the behaviour|4. Test - Prove the behaviour]]** <br>
-|  [[#Unit Tests|Unit Tests]]  |  [[#Boundary Cases|Boundary Cases]]  |  [[#Properties|Properties]]  |  [[#Integration Tests|Integration Tests]]  |  [[#Contract Tests|Contract Tests]]  |  [[#Test Doubles|Test Doubles]]  |  [[#Test Data|Test Data]]  |  [[#Deterministic Tests|Deterministic Tests]]  |  [[#Performance Tests|Performance Tests]]  |  [[#Security Tests|Security Tests]]  |
+**[4. Test - Prove the behaviour](#4-test---prove-the-behaviour)** <br>
+|  [Unit Tests](#unit-tests)  |  [Boundary Cases](#boundary-cases)  |  [Properties](#properties)  |  [Integration Tests](#integration-tests)  |  [Contract Tests](#contract-tests)  |  [Test Doubles](#test-doubles)  |  [Test Data](#test-data)  |  [Deterministic Tests](#deterministic-tests)  |  [Performance Tests](#performance-tests)  |  [Security Tests](#security-tests)  |
 
-**[[#5. Debug - Find the cause|5. Debug - Find the cause]]** <br>
-|  [[#Reproduce It|Reproduce It]]  |  [[#Gather Evidence|Gather Evidence]]  |  [[#Form a Hypothesis|Form a Hypothesis]]  |  [[#Use the Tools|Use the Tools]]  |  [[#Runtime Surprises|Runtime Surprises]]  |  [[#Races|Races]]  |  [[#Network Failures|Network Failures]]  |  [[#Slow Code|Slow Code]]  |  [[#Data Bugs|Data Bugs]]  |  [[#Finish the Fix|Finish the Fix]]  |
+**[5. Debug - Find the cause](#5-debug---find-the-cause)** <br>
+|  [Reproduce It](#reproduce-it)  |  [Gather Evidence](#gather-evidence)  |  [Form a Hypothesis](#form-a-hypothesis)  |  [Use the Tools](#use-the-tools)  |  [Runtime Surprises](#runtime-surprises)  |  [Races](#races)  |  [Network Failures](#network-failures)  |  [Slow Code](#slow-code)  |  [Data Bugs](#data-bugs)  |  [Finish the Fix](#finish-the-fix)  |
 
-**[[#6. Review - Make the change stronger|6. Review - Make the change stronger]]** <br>
-|  [[#Read the Diff|Read the Diff]]  |  [[#Correctness|Correctness]]  |  [[#Design Fit|Design Fit]]  |  [[#Readability|Readability]]  |  [[#Test Quality|Test Quality]]  |  [[#Security Review|Security Review]]  |  [[#Compatibility|Compatibility]]  |  [[#Review Conversations|Review Conversations]]  |  [[#Receive Feedback|Receive Feedback]]  |  [[#Approve Responsibly|Approve Responsibly]]  |
+**[6. Review - Make the change stronger](#6-review---make-the-change-stronger)** <br>
+|  [Read the Diff](#read-the-diff)  |  [Correctness](#correctness)  |  [Design Fit](#design-fit)  |  [Readability](#readability)  |  [Test Quality](#test-quality)  |  [Security Review](#security-review)  |  [Compatibility](#compatibility)  |  [Review Conversations](#review-conversations)  |  [Receive Feedback](#receive-feedback)  |  [Approve Responsibly](#approve-responsibly)  |
 
-**[[#7. Integrate - Make it work with everything else|7. Integrate - Make it work with everything else ]]** <br>
-|  [[#Git Basics|Git Basics]]  |  [[#Useful Commits|Useful Commits]]  |  [[#Branches|Branches]]  |  [[#Merge Conflicts|Merge Conflicts]]  |  [[#Dependencies|Dependencies]]  |  [[#Build Systems|Build Systems]]  |  [[#Continuous Integration|Continuous Integration]]  |  [[#Environment Parity|Environment Parity]]  |  [[#Schema Changes|Schema Changes]]  |  [[#Artifact Integrity|Artifact Integrity]]  |
+**[7. Integrate - Make it work with everything else](#7-integrate---make-it-work-with-everything-else)** <br>
+|  [Git Basics](#git-basics)  |  [Useful Commits](#useful-commits)  |  [Branches](#branches)  |  [Merge Conflicts](#merge-conflicts)  |  [Dependencies](#dependencies)  |  [Build Systems](#build-systems)  |  [Continuous Integration](#continuous-integration)  |  [Environment Parity](#environment-parity)  |  [Schema Changes](#schema-changes)  |  [Artifact Integrity](#artifact-integrity)  |
 
-**[[#8. Release - Put the change into real use|8. Release - Put the change into real use]]** <br>
-|  [[#Release Readiness|Release Readiness]]  |  [[#Deployment Targets|Deployment Targets]]  |  [[#Safe Rollouts|Safe Rollouts]]  |  [[#Rollback|Rollback]]  |  [[#Migration Execution|Migration Execution]]  |  [[#Feature Flags|Feature Flags]]  |  [[#Release Signals|Release Signals]]  |  [[#Tell People|Tell People]]  |  [[#Verify in Production|Verify in Production]]  |  [[#Handover|Handover]]  |
+**[8. Release - Put the change into real use](#8-release---put-the-change-into-real-use)** <br>
+|  [Release Readiness](#release-readiness)  |  [Deployment Targets](#deployment-targets)  |  [Safe Rollouts](#safe-rollouts)  |  [Rollback](#rollback)  |  [Migration Execution](#migration-execution)  |  [Feature Flags](#feature-flags)  |  [Release Signals](#release-signals)  |  [Tell People](#tell-people)  |  [Verify in Production](#verify-in-production)  |  [Handover](#handover)  |
 
-**[[#9. Operate - Keep the software useful|9. Operate - Keep the software useful]]** <br>
-|  [[#On-call|On-call]]  |  [[#Alerts|Alerts]]  |  [[#Incident Response|Incident Response]]  |  [[#Logs|Logs]]  |  [[#Metrics|Metrics]]  |  [[#Reliability|Reliability]]  |  [[#Capacity|Capacity]]  |  [[#Security Maintenance|Security Maintenance]]  |  [[#Support Work|Support Work]]  |  [[#Reduce Toil|Reduce Toil]]  |
+**[9. Operate - Keep the software useful](#9-operate---keep-the-software-useful)** <br>
+|  [On-call](#on-call)  |  [Alerts](#alerts)  |  [Incident Response](#incident-response)  |  [Logs](#logs)  |  [Metrics](#metrics)  |  [Reliability](#reliability)  |  [Capacity](#capacity)  |  [Security Maintenance](#security-maintenance)  |  [Support Work](#support-work)  |  [Reduce Toil](#reduce-toil)  |
 
-**[[#10. Evolve - Leave the code better|10. Evolve - Leave the code better]]** <br>
-|  [[#Refactor Safely|Refactor Safely]]  |  [[#Technical Debt|Technical Debt]]  |  [[#Upgrades|Upgrades]]  |  [[#API Evolution|API Evolution]]  |  [[#Data Evolution|Data Evolution]]  |  [[#Delete Code|Delete Code]]  |  [[#Keep Knowledge Useful|Keep Knowledge Useful]]  |  [[#Learn Deliberately|Learn Deliberately]]  |  [[#Choose Better Tools|Choose Better Tools]]  |  [[#Engineering Stewardship|Engineering Stewardship]]  |
+**[10. Evolve - Leave the code better](#10-evolve---leave-the-code-better)** <br>
+|  [Refactor Safely](#refactor-safely)  |  [Technical Debt](#technical-debt)  |  [Upgrades](#upgrades)  |  [API Evolution](#api-evolution)  |  [Data Evolution](#data-evolution)  |  [Delete Code](#delete-code)  |  [Keep Knowledge Useful](#keep-knowledge-useful)  |  [Learn Deliberately](#learn-deliberately)  |  [Choose Better Tools](#choose-better-tools)  |  [Engineering Stewardship](#engineering-stewardship)  |
 
 ## 1. Understand - Know what you are changing
 

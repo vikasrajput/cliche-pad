@@ -1,0 +1,10 @@
+title: Cliche Pad
+description: Short reminders for better conversations about software and architecture.
+baseurl: /cliche-pad
+url: https://vikasrajput.github.io
+markdown: kramdown
+kramdown:
+  input: GFM
+exclude:
+  - LICENSE
+  - README.md
