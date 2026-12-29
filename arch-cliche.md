@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "The Architect's Cliche Notebook"
+section_navigation: true
 ---
 
 # The Architect's Cliche Notebook

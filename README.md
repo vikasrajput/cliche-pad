@@ -18,3 +18,5 @@ If anything hurts your feelings, its a sign you have a lived example.
 ## Publishing
 
 GitHub Pages builds the site from the `main` branch. Edit the Markdown notebooks to update both the repository and the website; their contents links use standard Markdown heading anchors.
+
+On the website, notebook section headings stay visible while scrolling. Wider screens also show section navigation; smaller screens provide a Contents shortcut.

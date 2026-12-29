@@ -15,13 +15,13 @@ body {
   background: #f6f8fa;
 }
 
-nav, main {
+.site-header nav, main {
   max-width: 64rem;
   margin: 0 auto;
   padding: 1rem 1.5rem;
 }
 
-nav {
+.site-header nav {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem 1.5rem;
@@ -48,4 +48,81 @@ h2 {
   margin-top: 2.5rem;
   padding-bottom: 0.3rem;
   border-bottom: 1px solid #d0d7de;
+}
+
+.notebook-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 64rem) 15rem;
+  justify-content: center;
+  gap: 2rem;
+  max-width: 86rem;
+  margin: 0 auto;
+  padding-right: 1.5rem;
+}
+
+.notebook {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.notebook h2:not(#contents) {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: 0.75rem 0;
+  background: #fff;
+}
+
+.notebook h3 {
+  scroll-margin-top: 9rem;
+}
+
+.section-sidebar:not([hidden]) {
+  position: sticky;
+  top: 1rem;
+  align-self: start;
+  max-height: calc(100vh - 2rem);
+  overflow-y: auto;
+  padding-top: 1rem;
+  font-size: 0.875rem;
+}
+
+.section-sidebar ol {
+  padding-left: 1.5rem;
+}
+
+.section-sidebar li {
+  margin: 0.4rem 0;
+}
+
+.section-sidebar a[aria-current="location"] {
+  color: #24292f;
+  font-weight: 700;
+}
+
+.mobile-contents {
+  display: none;
+}
+
+@media (max-width: 75rem) {
+  .notebook-layout {
+    display: block;
+    padding-right: 0;
+  }
+
+  .section-sidebar:not([hidden]) {
+    display: none;
+  }
+
+  .mobile-contents {
+    display: block;
+    position: fixed;
+    right: 1rem;
+    bottom: 1rem;
+    z-index: 2;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #d0d7de;
+    border-radius: 0.4rem;
+    background: #fff;
+  }
 }

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "The Software Engineer's Cliche Notebook"
+section_navigation: true
 ---
 
 # The Software Engineer's Cliche Notebook

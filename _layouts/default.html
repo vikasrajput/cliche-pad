@@ -16,8 +16,23 @@
         <a href="https://github.com/vikasrajput/cliche-pad">GitHub</a>
       </nav>
     </header>
-    <main>
-      {{ content }}
-    </main>
+    <div{% if page.section_navigation %} class="notebook-layout"{% endif %}>
+      <main{% if page.section_navigation %} class="notebook"{% endif %}>
+        {{ content }}
+      </main>
+      {% if page.section_navigation %}
+      <aside class="section-sidebar" aria-label="Notebook sections" hidden>
+        <nav aria-label="Notebook sections">
+          <strong>On this page</strong>
+          <ol></ol>
+          <a href="#contents">Back to contents</a>
+        </nav>
+      </aside>
+      <a class="mobile-contents" href="#contents">Contents</a>
+      {% endif %}
+    </div>
+    {% if page.section_navigation %}
+    <script src="{{ '/section-navigation.js' | relative_url }}" defer></script>
+    {% endif %}
   </body>
 </html>
