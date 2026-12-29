@@ -1,0 +1,14 @@
+# Cliche Pad
+
+Short reminders for better conversations about software and architecture.
+
+These notebooks collect familiar and new technical and engineering leadership related cliches—including some that disagree. They are prompts, not rules: use them to question assumptions, explore trade-offs, and start conversations. Context matters more than a slogan.
+
+- [The Architect's Cliche Notebook](arch-cliche.md) — from discovery and design to operation and evolution.
+- [The Software Engineer's Cliche Notebook](engg-cliche.md) — from understanding a change to testing, release, and maintenance.
+
+For engineers, technical and business leaders alike: pick a reminder that fits the moment, and discuss what it means for your team and users.
+
+If anything hurts your feelings, its a sign you have a lived example.
+
+**Join in:** suggest a reminder, improve one, or explain when one falls short. Open an issue or submit a pull request. 
