@@ -10,9 +10,9 @@
   <body>
     <header class="site-header">
       <nav aria-label="Main navigation">
-        <a href="{{ '/' | relative_url }}">Cliche Pad</a>
-        <a href="{{ '/arch-cliche.html' | relative_url }}">Architecture</a>
-        <a href="{{ '/engg-cliche.html' | relative_url }}">Software Engineering</a>
+        <a {% if page.url == '/' %}aria-current="page"{% else %}href="{{ '/' | relative_url }}"{% endif %}>Cliche Pad</a>
+        <a {% if page.url == '/arch-cliche.html' %}aria-current="page"{% else %}href="{{ '/arch-cliche.html' | relative_url }}"{% endif %}>Architecture</a>
+        <a {% if page.url == '/engg-cliche.html' %}aria-current="page"{% else %}href="{{ '/engg-cliche.html' | relative_url }}"{% endif %}>Software Engineering</a>
         <a href="https://github.com/vikasrajput/cliche-pad">GitHub</a>
         <span class="repo-actions">
           <a href="https://github.com/vikasrajput/cliche-pad" title="Opens the repository, where you can select Star">&#9733; Star on GitHub</a>
