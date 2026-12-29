@@ -1,10 +1,10 @@
 ---
 layout: default
-title: "The Architect's Cliche Notebook"
+title: "The Architect's Cliche Notepad"
 section_navigation: true
 ---
 
-# The Architect's Cliche Notebook
+# The Architect's Cliche Notepad
 
 *One-line reminders for architects. Some old, some new. And a few disagree with each other.* 
 

@@ -27,6 +27,13 @@ body {
   gap: 0.5rem 1.5rem;
 }
 
+.repo-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  margin-left: auto;
+}
+
 main {
   padding-bottom: 4rem;
   overflow-wrap: break-word;

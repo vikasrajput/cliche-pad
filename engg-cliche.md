@@ -1,10 +1,10 @@
 ---
 layout: default
-title: "The Software Engineer's Cliche Notebook"
+title: "The Software Engineer's Cliche Notepad"
 section_navigation: true
 ---
 
-# The Software Engineer's Cliche Notebook
+# The Software Engineer's Cliche Notepad
 
 *One-line reminders for software engineers. Some old, some new. And a few disagree with each other.* 
 
