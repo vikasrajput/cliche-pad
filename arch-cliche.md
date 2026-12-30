@@ -11,7 +11,7 @@ section_navigation: true
 Cliches are lessons that survived. They travel because they're short, and they mislead for the same reason: they hide when they stop being true. Where two of these pull against each other, you've found a real trade-off. Knowing which one applies today is the job.
 
 **Use it** to challenge a design, open a review, run a critique - solo or with AI assistants or agents.
-**Improve it** by adding a mantra, or by challenging one and saying when it's wrong. <a class="button" href="https://github.com/vikasrajput/cliche-pad/edit/main/arch-cliche.md">PRs welcome</a>
+**Improve it** by adding a mantra, or by challenging one and saying when it's wrong. [PRs welcome.](https://github.com/vikasrajput/cliche-pad/edit/main/arch-cliche.md)
 
 ## Contents
 
